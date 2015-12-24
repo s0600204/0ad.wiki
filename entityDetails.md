@@ -1,4 +1,4 @@
-## entitydetails
+## entityDetails
 
 This branch contains modifications to both the structree and the in-game GUI to permit viewing of further information about an entity (unit, building, game object) or technology, by right-clicking its emblem/icon in the interface.
 

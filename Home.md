@@ -13,10 +13,10 @@ Anyhow, in no particular order, the branches. The following can be used straight
 * [[civselect]]
 * [[entityDetails]]
 * [[structree]]
-  - structree_tabbed
+  - structree_tabs
 * [[resource_agnostic]]
 
-And the following will need you to recompile. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
+And the following branches will require you to recompile 0AD in order to use. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
 
 * [[scrolling]]
 
