@@ -18,7 +18,7 @@ Anyhow, in no particular order, the branches. The following can be used straight
 
 And the following branches will require you to recompile 0AD in order to use. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
 
-* [[scrolling]]
+* [[scrollable]]
 
 Oh, and welcome, thanks for your interest!
 
