@@ -12,6 +12,7 @@ Anyhow, in no particular order, the branches. The following can be used straight
 
 * [[civselect]]
 * [[entityDetails]]
+* [[gatherer_count]]
 * [[structree]]
   - structree_tabs
 * [[resource_agnostic]]

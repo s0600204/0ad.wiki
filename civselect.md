@@ -14,3 +14,4 @@ This branch started off as a rebase of my 0ad-civselection-mod. I moved it here 
 * Posting of first publically avaialble prototype - http://wildfiregames.com/forum/index.php?showtopic=19724&page=2#entry306957
 * Screenshot of an old version - http://i.imgur.com/KQFfIhf.png
 * Original mod repo (might be out of date) - https://github.com/s0600204/0ad-civselection-mod
+* More recent screenshots, June 2016 - https://imgur.com/a/qwikb
