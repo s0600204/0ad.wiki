@@ -11,15 +11,16 @@ There are a number of branches in this repo. To make it clearer what each branch
 Anyhow, in no particular order, the branches. The following can be used straight off, with no recompilation of the game necessary:
 
 * [[civselect]]
-* [[entityDetails]]
 * [[gatherer_count]]
 * [[structree]]
-  - structree_tabs
-* [[resource_agnostic]]
+* [[resource_agnostic]] - [trac ticket](http://trac.wildfiregames.com/ticket/3934)
+* 3993_notciv - [trac ticket](http://trac.wildfiregames.com/ticket/3993)
+* 4079_upgradeEntity - [trac ticket](http://trac.wildfiregames.com/ticket/4079)
+* 3747_modifiers - [trac ticket](http://trac.wildfiregames.com/ticket/3747)
 
 And the following branches will require you to recompile 0AD in order to use. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
 
-* [[scrolling]]
+* [[elexis-scrolling]]
 
 Oh, and welcome, thanks for your interest!
 

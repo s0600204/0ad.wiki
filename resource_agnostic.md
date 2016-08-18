@@ -18,21 +18,22 @@ To add an new resource:
 2. Provide two icons, in the form of `{res}.png` and `{res}_small.png`, and place them in `art/textures/ui/session/icons/resources`
 3. Amend `gui/common/setup_resources.xml` so that you can use `[icon={res}]` in game UI texts.
 
-And your new resource is now usable for tribute, loot or barter.
+Congratulations! Your new resource can now be used for tribute, trade, loot, or barter.
 
 To permit gathering this new resource:
 
-1. You'll need to supply two cursors, in the form `action-gather-{res}` and `action-return-{res}`, and place them in `art/textures/cursors`.
-   They get included automagically.
-2. Then to the units (or their parent templates) doing the gathering, add a gather rate `ResourceGatherer/Rates/{res}` and a capacity `ResourceGatherer/Capacities/{res}`.
+1. You'll need to supply two cursors, in the form `action-gather-{res}` and `action-return-{res}`, and place them in `art/textures/cursors`. They get included automagically.
+2. To the templates of the units (or their parent templates) doing the gathering, add a gather rate `ResourceGatherer/Rates/{res}` and a capacity `ResourceGatherer/Capacities/{res}`.
 3. And to create a dropsite, add the resource code to a structure's `ResourceDropsite/Types`.
-4. Lastly, you'll have to modify the `art/actor` xml files of *all* the actors of *all* the units you wish to gather this new resource so as to tell the game which animations and props to use on units for gathering and returning with your new resource. Every civ that has that unit, every promotion level.
+4. For animations and props, first create/define them if needed (see official wiki on how to make art assets and animations)
+5. Next, create `biped/carry_{res}.xml` and `biped/gather_{subtype}.xml` files inside `art/variants`, defining the props and animations to use. (See current files in the folder for inspiration)
+6. Then, add these new variants to all *all* the actors of *all* the units you wish to gather this new resource, at *every* promotion level.
 
 To remove a resource:
 
-1. Add `.DELETED` to the end of the resource's JSON file. That's it.
+1. Set the `enabled` property in the resource's JSON file to false. That's it. (The rest of the file, particularly the `code` and `subtypes` properties, must remain intact)
 
-Please note that the GUI only has space for eight resources maximum. Anymore will cause errors.
+Please note that the GUI only has space for eight resources maximum. Having more than eight will not cause any errors - they just won't be displayed.
 
 #### Known Issues
 * To add a new resource, a modder has to modify `gui/common/setup_resources.xml` in a not-very-mod-friendly fashion.

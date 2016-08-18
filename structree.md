@@ -6,9 +6,11 @@ The [original concept](http://wildfiregames.com/forum/index.php?showtopic=17025)
 
 This, and its sub-branches, are various development possibilities for the structree. At the current time, there are the following sub-branches:
 
-#### structree_tabs
+There's nothing here :(
 
-People seem to like the structree. It's even available to players during a game-session by pressing the emblem at the top of the screen. This subbranch is an attempt to see what the structree would be like if it were expanded to become a sort-of in-game encyclopedia/reference manual, containing overarching information about more than just the structures. It was originally designed to work in unison with the [[entityDetails]] branch, which can provide more specific information focused on a particular entity.
+Okay, admittedly there *is* something I'm working on, but it's not ready yet. I hope to have it ready for Christmas 2016, to commemorate two years being part of the core 0ad repo.
+
+So watch this space...
 
 #### See also:
 * Original concept image - http://wildfiregames.com/forum/index.php?showtopic=17025
