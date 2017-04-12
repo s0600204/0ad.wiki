@@ -8,7 +8,7 @@ The dialog is implemented as a separate page, and thus can be used elsewhere in 
 
 This branch started off as a rebase of my 0ad-civselection-mod. I moved it here to permit easier tracking of changes of core content.
 
-More recently (May 2016) the contents of this branch were taken and used (with my permission) in [ticket #3938](http://trac.wildfiregames.com/ticket/3987). **Sandarac**, the contributor working on that ticket, has made some extensive modifications which mean it looks and functions somewhat differently. I have had little to no part in the changes.
+More recently (May 2016) the contents of this branch were taken and used (with my permission) in [ticket #3938](http://trac.wildfiregames.com/ticket/3987). **Sandarac**, the contributor working on that ticket, has made some extensive modifications which means it looks and functions somewhat differently. I have had little to no part in the changes.
 
 #### Known Problems:
 * Some group emblems (particularly those for cultural groups) may not be appropriate.

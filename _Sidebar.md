@@ -2,22 +2,25 @@
 
 [[Home|Home]]
 
---
+---
+###### Current
 
-[3747_modifiers](http://trac.wildfiregames.com/ticket/3747)
+3670_reqTooltips - [trac](http://trac.wildfiregames.com/ticket/3670)
 
-[3993_notciv](http://trac.wildfiregames.com/ticket/3993)
-
-[4079_upgradeEntity](http://trac.wildfiregames.com/ticket/4079)
-
-[[civselect]]
+4079_upgradeEntity - [trac](http://trac.wildfiregames.com/ticket/4079) / [phab](https://code.wildfiregames.com/D92)
 
 [[gatherer_count]]
 
-[[resource_agnostic]]
+maxSize - [trac](http://trac.wildfiregames.com/ticket/4321)
 
-[[structree]]
+---
+###### Abandoned
 
---
+[[civselect]]
 
-[[elexis-scrolling]]
+cts - [trac](http://trac.wildfiregames.com/ticket/4075)
+
+---
+###### Guides
+
+[[Adding/Removing Resources|moddingResources]]
