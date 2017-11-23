@@ -7,11 +7,15 @@
 
 3670_reqTooltips - [trac](http://trac.wildfiregames.com/ticket/3670)
 
-4079_upgradeEntity - [trac](http://trac.wildfiregames.com/ticket/4079) / [phab](https://code.wildfiregames.com/D92)
-
 [[gatherer_count]]
 
-maxSize - [trac](http://trac.wildfiregames.com/ticket/4321)
+rmgen_walls - [trac](http://trac.wildfiregames.com/ticket/2944) / [phab](https://code.wildfiregames.com/D900)
+
+cpp_textsize_part1 - [phab](https://code.wildfiregames.com/D836)
+
+cpp_textsize_part2 - [phab revision](https://code.wildfiregames.com/D844)
+
+scrollCleanup - [phab revision](https://code.wildfiregames.com/D761)
 
 ---
 ###### Abandoned
@@ -19,6 +23,8 @@ maxSize - [trac](http://trac.wildfiregames.com/ticket/4321)
 [[civselect]]
 
 cts - [trac](http://trac.wildfiregames.com/ticket/4075)
+
+maxSize - [trac](http://trac.wildfiregames.com/ticket/4321)
 
 ---
 ###### Guides

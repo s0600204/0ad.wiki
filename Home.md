@@ -12,12 +12,16 @@ As it is an open-source project, contributions are welcome to the core project. 
 The following can be used straight off, with no recompilation of the game necessary:
 
 * [[gatherer_count]]
-* 3670_reqTooltips - [trac ticket](http://trac.wildfiregames.com/ticket/3670)
-* 4079_upgradeEntity - [trac ticket](http://trac.wildfiregames.com/ticket/4079) / [phabricator](https://code.wildfiregames.com/D92)
+* 3670_reqTooltips - [trac ticket](http://trac.wildfiregames.com/ticket/3670) (Warning: may not apply cleanly!)
+* rmgen_walls - [trac ticket](http://trac.wildfiregames.com/ticket/2944) / [Phab revision](https://code.wildfiregames.com/D900)
 
 And the following branch(es) will require you to recompile 0AD in order to use. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
 
-* maxSize - [trac ticket](http://trac.wildfiregames.com/ticket/4321)
+* cpp_textsize_part1 - [Phab revision](https://code.wildfiregames.com/D836) - Return correct width from the `GenerateText()` function.
+  - cpp_textsize_part2 - [Phab revision](https://code.wildfiregames.com/D844) - Add a `GetTextSize()` function to the gui.
+  - scrollCleanup - [Phab revision](https://code.wildfiregames.com/D761) - Cleanup scrollbar code
+    * horiz_scroll - Implementation of a horizontal scrollbar (unused by anything as of yet)
+* numfmt - Work-in-progress attempt at formatting numbers in a localised manner.
 
 
 #### "Abandoned" Branches
@@ -26,6 +30,7 @@ These are branches I either have no desire to continue, or have been taken over 
 
 * [[civselect]]
 * cts - (Capture the Sheep) [trac ticket](http://trac.wildfiregames.com/ticket/4075)
+* maxSize - [trac ticket](http://trac.wildfiregames.com/ticket/4321) (Requires compilation)
 
 
 #### Guides
