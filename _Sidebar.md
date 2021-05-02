@@ -11,11 +11,9 @@
 
 rmgen_walls - [trac](http://trac.wildfiregames.com/ticket/2944) / [phab](https://code.wildfiregames.com/D900)
 
-cpp_textsize_part1 - [phab](https://code.wildfiregames.com/D836)
+scrollCleanup - [phab](https://code.wildfiregames.com/D761)
 
-cpp_textsize_part2 - [phab revision](https://code.wildfiregames.com/D844)
-
-scrollCleanup - [phab revision](https://code.wildfiregames.com/D761)
+horiz_scroll - ...
 
 ---
 ###### Abandoned
