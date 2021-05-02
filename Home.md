@@ -17,10 +17,8 @@ The following can be used straight off, with no recompilation of the game necess
 
 And the following branch(es) will require you to recompile 0AD in order to use. Please see the project's [Build Instructions](http://trac.wildfiregames.com/wiki/BuildInstructions) for details on how to do this.
 
-* cpp_textsize_part1 - [Phab revision](https://code.wildfiregames.com/D836) - Return correct width from the `GenerateText()` function.
-  - cpp_textsize_part2 - [Phab revision](https://code.wildfiregames.com/D844) - Add a `GetTextSize()` function to the gui.
-  - scrollCleanup - [Phab revision](https://code.wildfiregames.com/D761) - Cleanup scrollbar code
-    * horiz_scroll - Implementation of a horizontal scrollbar (unused by anything as of yet)
+* scrollCleanup - [Phab revision](https://code.wildfiregames.com/D761) - Cleanup scrollbar code
+  - horiz_scroll - Implementation of a horizontal scrollbar (unused by anything as of yet)
 * numfmt - Work-in-progress attempt at formatting numbers in a localised manner.
 
 
